@@ -1,0 +1,7 @@
+{
+  "name": "Nate's Menu Generation Prolificator",
+  "description": "A professional-grade menu creation suite for restaurants, food trucks, and vendors. Design, describe, and print beautiful double-sided menus using AI-powered copy generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
